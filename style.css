@@ -108,7 +108,7 @@ nav a:hover::after {
 /* HOME */
 
 .intro {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.705), rgba(0, 0, 0, 0.76)), url(/img/Annibale-Carracci-Hunting.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.705), rgba(0, 0, 0, 0.76)), url(img/Annibale-Carracci-Hunting.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -176,7 +176,7 @@ nav a:hover::after {
 
 
 .contenedor-tarjetas {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.705)), url(/img/fondo2.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.76), rgba(0, 0, 0, 0.705)), url(img/fondo2.jpg);
     background-repeat: repeat;
     background-size: auto;
     background-attachment: scroll;
@@ -245,7 +245,7 @@ nav a:hover::after {
     padding: 5rem 5%;
     background-color: #1a1a1a;
     min-height: 500px;
-    background-image:linear-gradient(-90deg, rgb(0, 0, 0), rgba(0, 0, 0, 0.089) 150%), url(/img/collage.PNG);
+    background-image:linear-gradient(-90deg, rgb(0, 0, 0), rgba(0, 0, 0, 0.089) 150%), url(img/collage.PNG);
 }
 
 .texto {
@@ -546,7 +546,7 @@ footer {
 
     .personaliza {
         padding: 3rem 5%;
-        background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(/img/collage.PNG);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(img/collage.PNG);
     }
 
  
@@ -563,9 +563,9 @@ footer {
     }
 }
 
-/* Móviles grandes (max-width: 768px) */
+/* Celulares grandes (max-width: 768px) */
 @media (max-width: 768px) {
-    /* Header */
+    
     header {
         padding: 1rem;
     }
@@ -582,7 +582,7 @@ footer {
     }
 
     nav a {
-        font-size: 0.85rem;
+        font-size: 1rem;
         letter-spacing: 0.5px;
     }
 
@@ -593,13 +593,13 @@ footer {
     }
 
     .intro h1 {
-        font-size: 2rem;
+        font-size: 3rem;
         margin: 1rem;
     }
 
     .intro p {
         max-width: 90vw;
-        font-size: 0.95rem;
+        font-size: 1rem;
         padding: 0.5rem;
     }
 
@@ -609,7 +609,7 @@ footer {
     }
 
     .productos-1 h1 {
-        font-size: 1.8rem;
+        font-size: 2rem;
     }
 
     .productos-1 p {
@@ -690,7 +690,7 @@ footer {
     }
 }
 
-/* Móviles pequeños (max-width: 480px) */
+/* Celulares pequeños (max-width: 480px) */
 @media (max-width: 480px) {
 
     .logo {

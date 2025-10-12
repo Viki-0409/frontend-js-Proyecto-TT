@@ -16,7 +16,6 @@
     font-style: italic;
 }
 
-
 .playfair-titulo {
     font-family: "Playfair Display", serif;
     font-optical-sizing: auto;
@@ -571,7 +570,7 @@ footer {
     }
 
     .logo {
-        font-size: 1.5rem;
+        font-size: 3rem;
         letter-spacing: 1px;
     }
 
@@ -582,7 +581,7 @@ footer {
     }
 
     nav a {
-        font-size: 1rem;
+        font-size: 2rem;
         letter-spacing: 0.5px;
     }
 
@@ -593,13 +592,13 @@ footer {
     }
 
     .intro h1 {
-        font-size: 3rem;
+        font-size: 4rem;
         margin: 1rem;
     }
 
     .intro p {
         max-width: 90vw;
-        font-size: 1rem;
+        font-size: 2rem;
         padding: 0.5rem;
     }
 
@@ -609,11 +608,11 @@ footer {
     }
 
     .productos-1 h1 {
-        font-size: 2rem;
+        font-size: 4rem;
     }
 
     .productos-1 p {
-        font-size: 1rem;
+        font-size: 2rem;
         padding: 0 0.5rem;
     }
 
@@ -631,12 +630,12 @@ footer {
     }
 
     .card h3 {
-        font-size: 1.1rem;
+        font-size: 3rem;
         max-width: 100%;
     }
 
     .card p {
-        font-size: 1.2rem;
+        font-size: 2.2rem;
         max-width: 100%;
     }
 
@@ -646,7 +645,7 @@ footer {
     }
 
     .texto {
-        gap: 1rem;
+        gap: 2rem;
     }
 
     .texto img {
@@ -654,15 +653,15 @@ footer {
     }
 
     .texto h1 {
-        font-size: 1.5rem;
+        font-size: 4rem;
     }
 
     .texto h3 {
-        font-size: 1.1rem;
+        font-size: 3rem;
     }
 
     .texto .link {
-        font-size: 1.1rem;
+        font-size: 3rem;
         padding: 0.8rem 2rem;
     }
 
@@ -694,7 +693,7 @@ footer {
 @media (max-width: 480px) {
 
     .logo {
-        font-size: 1.3rem;
+        font-size: 2.3rem;
     }
 
     nav {
@@ -702,7 +701,7 @@ footer {
     }
 
     nav a {
-        font-size: 0.75rem;
+        font-size: 1.75rem;
         padding-bottom: 3px;
     }
 
@@ -711,21 +710,21 @@ footer {
     }
 
     .intro h1 {
-        font-size: 1.6rem;
+        font-size: 2.6rem;
         margin: 0.8rem;
     }
 
     .intro p {
-        font-size: 0.85rem;
+        font-size: 1.85rem;
         padding: 0.3rem;
     }
 
     .productos-1 h1 {
-        font-size: 1.5rem;
+        font-size: 2.5rem;
     }
 
     .productos-1 p {
-        font-size: 0.9rem;
+        font-size: 2rem;
     }
 
     .contenedor-tarjetas {
@@ -739,7 +738,7 @@ footer {
     }
 
     .card h3 {
-        font-size: 1rem;
+        font-size: 2rem;
         min-height: auto;
     }
 
@@ -805,3 +804,97 @@ footer {
         font-size: 1.3rem;
     }
 }
+
+
+/* formularios ( no les puse media querie :( ) */
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: #ebdbb0;
+    font-weight: 500;
+}
+
+input[type="email"],
+input[type="text"],
+select,
+textarea {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+    background-color: #1f1a08c2;
+    color: #ebdbb0;
+    border: none;
+    border-radius: 0rem;
+    transition: all 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+input::placeholder {
+    color: #6b6570;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+    font-family: 'Lora', serif;
+}
+
+select {
+    cursor: pointer;
+}
+
+select option {
+    background-color: #1d1a20;
+    color: #ebdbb0;
+}
+
+button[type="submit"] {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    background-color: #d4af379d;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 0rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 1rem;
+}
+
+button[type="submit"]:hover {
+    background-color: #f0c040;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
